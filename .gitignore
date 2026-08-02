@@ -1,0 +1,11 @@
+.inext/
+.env
+.openai
+.env 
+.venv/
+node_modules/
+.vinext/
+dist/
+.wrangler/
+backend/__pycache__/
+tests/__pycache__/

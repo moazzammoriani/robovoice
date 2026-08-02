@@ -1,0 +1,22 @@
+[project]
+name = "gemini-live-voice"
+version = "0.1.0"
+description = "FastAPI relay for a Gemini 3.1 Flash Live voice conversation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.116.0",
+  "google-genai>=1.33.0",
+  "uvicorn[standard]>=0.35.0",
+]
+
+[dependency-groups]
+dev = [
+  "httpx>=0.28.1",
+  "pytest>=8.4.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
